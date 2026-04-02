@@ -1,0 +1,284 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../../node_modules/@fortawesome/fontawesome-free/css/all.min.css";
+
+
+@font-face {
+    font-family: 'Helvetica Neue Bold';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/HelveticaNeueBold.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Helvetica Neue';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/HelveticaNeueRoman.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Helvetica Neue Medium';
+    font-style: normal;
+    font-display: swap;
+    src: url('../fonts/HelveticaNeueMedium.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Helvetica Neue Light';
+    font-style: normal;
+    font-weight: 200;
+    font-display: swap;
+    src: url('../fonts/HelveticaNeueLight.otf') format('opentype');
+}
+
+/**
+BODY
+ */
+body {
+    @apply antialiased font-helv-neue-light text-body-s md:text-base text-grey-700;
+}
+
+h1 {
+    @apply font-helv-neue-bold;
+}
+
+
+h2 {
+    @apply font-helv-neue-bold mb-1;
+}
+
+h3 {
+    @apply font-helv-neue-bold mb-1;
+}
+
+.paragraph h2 {
+    @apply mt-6 text-2xl;
+}
+
+.paragraph h3 {
+    @apply mt-4 text-xl;
+}
+
+.paragraph p {
+    @apply text-base mb-2;
+}
+
+.paragraph ul, ul {
+    @apply my-4 list-disc pl-8;
+}
+
+table {
+    tr {
+        td {
+            border: 1px solid;
+            padding: 7px;
+        }
+    }
+}
+/**
+NAVIGATION
+ */
+.menu-menu-principal-container li {
+    @apply mx-4;
+
+    a {
+        @apply font-helv-neue-bold;
+    }
+}
+
+.menu-btn {
+    @apply bg-black py-[10px] px-[32px] rounded-full my-3;
+
+    a {
+        @apply font-helv-neue-bold text-white text-[0.6rem] lg:text-sm;
+    }
+}
+
+.footer-menu {
+    li {
+        @apply my-2;
+    }
+}
+
+#menu-footer-bas {
+    @apply list-none pl-0;
+}
+
+.menu-mobile {
+    @apply bg-[url('../images/svg/burger.svg')];
+}
+
+/**
+FOOTER
+ */
+.phone {
+    a {
+        &:before {
+            content: url('../images/svg/phone.svg');
+            @apply w-[16px] h-[16px] mr-3;
+        }
+    }
+}
+
+.footer-bottom {
+    a {
+        @apply font-helv-neue-bold text-[12px] underline;
+    }
+}
+
+/** 
+SLIDER
+ */
+
+
+
+/* Background fade-in */
+@keyframes fadeInBackground {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Menu items fade-in one by one */
+@keyframes fadeInItems {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        /* Optional: adds a slight movement */
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Custom class for background fade-in */
+.fade-in {
+    animation: fadeInBackground 0.5s ease-in-out;
+}
+
+.menu-mobile-ul li {
+    opacity: 0;
+}
+
+.cmplz-manage-consent::before {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    content: "\f564";
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 1px;
+    color: white;
+    font-size: 2rem;
+}
+
+#cmplz-manage-consent .cmplz-manage-consent {
+    bottom: 5% !important;
+    right: 4% !important;
+    height: auto !important;
+    border-radius: 100% !important;
+    color: #333 !important;
+    background: #333 !important;
+    padding: 15px 15px 15px 15px !important;
+    min-width: unset !important;
+    font-size: 0;
+}
+
+.swiper-next:after,
+.swiper-prev:after {
+    content: url('../images/svg/arrow-slider.svg');
+    margin-top: 5px;
+}
+
+.swiper-next:after {
+    transform: scaleX(-1);
+}
+
+/* STICKY STYLES
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+#header.is-sticky {
+    position: fixed;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.1);
+
+    backdrop-filter: blur(10px);
+    animation: slideDown 0.35s ease-out;
+}
+
+#header.is-sticky .logo {
+    /* max-width: 80%; */
+    display: block !important;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* NAV */
+/* Basic styling for the menu */
+#menu-menu-principal, #menu-menu-principal-1 {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+#menu-menu-principal > li {
+    position: relative; /* Needed for positioning the submenu */
+    margin-right: 20px; /* Space between top-level menu items */
+}
+
+#menu-menu-principal a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    display: block;
+}
+
+/* Submenu styling */
+.sub-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    top: 100%; /* Position below the parent menu item */
+    left: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    display: none; /* Hide submenu by default */
+    z-index: 1000; /* Ensure it appears above other content */
+}
+
+.sub-menu li {
+    margin: 0;
+}
+
+.sub-menu a {
+    padding: 10px 15px;
+    color: #333;
+    white-space: nowrap; /* Prevent text wrapping */
+}
+
+/* Show submenu on hover */
+#menu-menu-principal > li:hover .sub-menu {
+    display: block;
+}
+
+.social-icons a {
+    font-size: 0;
+}

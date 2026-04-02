@@ -1,0 +1,2 @@
+<div class="swiper-prev absolute hidden lg:flex <?php echo e($top); ?> opacity-50 rounded-full border -left-[80px] h-[50px] w-[50px] bg-white justify-center items-center"></div>
+<div class="swiper-next absolute hidden lg:flex <?php echo e($top); ?> rounded-full border -right-[80px] h-[50px] w-[50px] bg-white justify-center items-center"></div><?php /**PATH /home/ninapres/celiotalents/web/app/themes/celio/resources/views/partials/ui/swipenav.blade.php ENDPATH**/ ?>

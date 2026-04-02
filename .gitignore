@@ -1,0 +1,47 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Env files
+.env
+.env.*
+
+# Dependency directories
+/vendor/
+/node_modules/
+
+# Bedrock web files generated / not versioned
+/web/app/uploads/
+/web/wp/
+/web/wp-config.php
+
+# Cache / logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build files if you do not want to version them
+# Uncomment if needed
+# /web/app/themes/your-theme/public/
+# /web/app/themes/your-theme/dist/
+# /web/app/themes/your-theme/build/
+
+# Optional: ignore all plugins except custom ones
+# Uncomment only if your plugins are installed via Composer
+# /web/app/plugins/*
+# !/web/app/plugins/your-custom-plugin/
+
+# Optional: ignore all themes except custom one
+# Uncomment only if needed
+# /web/app/themes/*
+# !/web/app/themes/your-theme/
+
+# Auth / private package credentials
+auth.json
+composer-auth.json

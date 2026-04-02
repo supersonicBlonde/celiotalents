@@ -1,0 +1,139 @@
+0000.000 (0) Opened log file at time: Tue, 03 Dec 2024 10:32:11 +0000 on http://celiotalents.localhost/wp
+0000.003 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.24.4 WP: 6.6.1 PHP: 8.1.2-1ubuntu2.19 (apache2handler, Linux LAPTOP-QM05TCU4 5.15.146.1-microsoft-standard-WSL2 #1 SMP Thu Jan 11 04:09:03 UTC 2024 x86_64) MySQL: 10.4.32-MariaDB (max packet size=67108864) WPLANG: fr_FR Server: Apache/2.4.52 (Ubuntu) safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 5.7M | 14M) multisite: N openssl: OpenSSL 3.0.2 15 Mar 2022 mcrypt: N LANG: C ZipArchive::addFile: Y
+0000.005 (0) Free space on disk containing Updraft's temporary directory: 969995 MB
+0000.011 (0) Tasks: Backup files: 0 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.018 (0) Requesting semaphore lock (d) (apparently not via scheduler)
+0000.031 (0) Set semaphore last lock (d) time to 2024-12-03 10:32:11
+0000.033 (0) Semaphore lock (d) complete
+0000.039 (0) Backup run: resumption=0, nonce=3182ecba10f9, file_nonce=3182ecba10f9 begun at=1733221931 (0s ago), job type=backup
+0000.042 (0) Scheduling a resumption (1) after 300 seconds (1733222231) in case this run gets aborted
+0000.070 (0) This backup run is not intended for files - skipping
+0000.072 (0) Beginning creation of database dump (WordPress DB)
+0000.075 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,NO_ENGINE_SUBSTITUTION
+0000.081 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0000.161 (0) Output: /*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nDROP TABLE IF EXISTS `wp_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_client */;\n/*!50503 SET character_set_client = utf8mb4 */;\n (truncated - 1454 bytes total)
+0000.163 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0000.193 (0) Table wp_options: Total expected rows (via COUNT): 300
+0000.195 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.233 (0) Table wp_options: Rows added in this batch (next record: 1754): 296 (uncompressed bytes in this segment=550403) in 0.06 seconds
+0000.244 (0) Table wp_options: finishing file(s) (2, 106.7 KB)
+0000.262 (0) Table wp_users: Total expected rows (via COUNT): 2
+0000.264 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.269 (0) Table wp_users: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1395) in 0.02 seconds
+0000.275 (0) Table wp_users: finishing file(s) (2, 0.7 KB)
+0000.293 (0) Table wp_usermeta: Total expected rows (via COUNT): 44
+0000.295 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.300 (0) Table wp_usermeta: Rows added in this batch (next record: 44): 44 (uncompressed bytes in this segment=3240) in 0.02 seconds
+0000.308 (0) Table wp_usermeta: finishing file(s) (2, 1.5 KB)
+0000.330 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0000.334 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=630) in 0.02 seconds
+0000.342 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0000.358 (0) Table wp_comments: Total expected rows (via COUNT): 1
+0000.360 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.366 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1881) in 0.02 seconds
+0000.371 (0) Table wp_comments: finishing file(s) (2, 0.7 KB)
+0000.398 (0) Table wp_links: Total expected rows (via COUNT): 0
+0000.403 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1023) in 0.02 seconds
+0000.409 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0000.414 (0) Table wp_postmeta: Total expected rows (approximate): 8979
+0000.492 (0) Table wp_postmeta: binary mysqldump finished (writes: 32, bytes 933805, return code 0) in 0.08 seconds
+0000.498 (0) Table wp_postmeta: finishing file(s) (1, 102.1 KB)
+0000.521 (0) Table wp_posts: Total expected rows (via COUNT): 292
+0000.523 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.534 (0) Table wp_posts: Rows added in this batch (next record: 331): 292 (uncompressed bytes in this segment=137729) in 0.03 seconds
+0000.542 (0) Table wp_posts: finishing file(s) (2, 17.3 KB)
+0000.558 (0) Table wp_term_relationships: Total expected rows (approximate): 25
+0000.564 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 27 (uncompressed bytes in this segment=1045) in 0.02 seconds
+0000.571 (0) Table wp_term_relationships: finishing file(s) (2, 0.5 KB)
+0000.595 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 7
+0000.598 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.602 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 7): 7 (uncompressed bytes in this segment=1040) in 0.03 seconds
+0000.610 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.5 KB)
+0000.632 (0) Table wp_termmeta: Total expected rows (via COUNT): 0
+0000.636 (0) Table wp_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=603) in 0.02 seconds
+0000.642 (0) Table wp_termmeta: finishing file(s) (2, 0.4 KB)
+0000.659 (0) Table wp_terms: Total expected rows (via COUNT): 7
+0000.661 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.666 (0) Table wp_terms: Rows added in this batch (next record: 7): 7 (uncompressed bytes in this segment=892) in 0.02 seconds
+0000.670 (0) Table wp_terms: finishing file(s) (2, 0.5 KB)
+0000.688 (0) Table wp_cmplz_cookiebanners: Total expected rows (via COUNT): 6
+0000.690 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.694 (0) Table wp_cmplz_cookiebanners: Rows added in this batch (next record: 6): 6 (uncompressed bytes in this segment=29788) in 0.02 seconds
+0000.699 (0) Table wp_cmplz_cookiebanners: finishing file(s) (2, 2.9 KB)
+0000.716 (0) Table wp_cmplz_cookies: Total expected rows (via COUNT): 90
+0000.718 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.722 (0) Table wp_cmplz_cookies: Rows added in this batch (next record: 90): 90 (uncompressed bytes in this segment=12908) in 0.02 seconds
+0000.727 (0) Table wp_cmplz_cookies: finishing file(s) (2, 1.9 KB)
+0000.745 (0) Table wp_cmplz_dnsmpd: Total expected rows (via COUNT): 0
+0000.749 (0) Table wp_cmplz_dnsmpd: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=810) in 0.01 seconds
+0000.754 (0) Table wp_cmplz_dnsmpd: finishing file(s) (2, 0.4 KB)
+0000.776 (0) Table wp_cmplz_services: Total expected rows (via COUNT): 12
+0000.778 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0000.782 (0) Table wp_cmplz_services: Rows added in this batch (next record: 12): 12 (uncompressed bytes in this segment=2938) in 0.02 seconds
+0000.789 (0) Table wp_cmplz_services: finishing file(s) (2, 0.9 KB)
+0000.792 (0) PHP event: code E_WARNING: filemtime(): stat failed for /home/ninapres/celiotalents/web/app/updraft/backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db.gz (line 1925, /home/ninapres/celiotalents/web/app/plugins/updraftplus/backup.php)
+0000.794 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_options.table.tmpr1755.gz (1/16/fopen): adding to final database dump
+0000.796 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_options.table.gz (2/16/fopen): adding to final database dump
+0000.798 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_users.table.tmpr3.gz (3/16/fopen): adding to final database dump
+0000.800 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_users.table.gz (4/16/fopen): adding to final database dump
+0000.801 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_usermeta.table.tmpr45.gz (5/16/fopen): adding to final database dump
+0000.803 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_usermeta.table.gz (6/16/fopen): adding to final database dump
+0000.805 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_commentmeta.table.tmpr0.gz (7/16/fopen): adding to final database dump
+0000.807 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_commentmeta.table.gz (8/16/fopen): adding to final database dump
+0000.810 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_comments.table.tmpr2.gz (9/16/fopen): adding to final database dump
+0000.812 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_comments.table.gz (10/16/fopen): adding to final database dump
+0000.814 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_links.table.tmpr0.gz (11/16/fopen): adding to final database dump
+0000.816 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_links.table.gz (12/16/fopen): adding to final database dump
+0000.818 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_postmeta.table.gz (13/16/fopen): adding to final database dump
+0000.821 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_posts.table.tmpr332.gz (14/16/fopen): adding to final database dump
+0000.823 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_posts.table.gz (15/16/fopen): adding to final database dump
+0000.824 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_term_relationships.table.tmpr100001.gz (16/16/fopen): adding to final database dump
+0000.826 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_term_relationships.table.gz (17/16/fopen): adding to final database dump
+0000.827 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_term_taxonomy.table.tmpr8.gz (18/16/fopen): adding to final database dump
+0000.829 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_term_taxonomy.table.gz (19/16/fopen): adding to final database dump
+0000.830 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_termmeta.table.tmpr0.gz (20/16/fopen): adding to final database dump
+0000.831 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_termmeta.table.gz (21/16/fopen): adding to final database dump
+0000.832 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_terms.table.tmpr8.gz (22/16/fopen): adding to final database dump
+0000.834 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_terms.table.gz (23/16/fopen): adding to final database dump
+0000.836 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_cookiebanners.table.tmpr7.gz (24/16/fopen): adding to final database dump
+0000.837 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_cookiebanners.table.gz (25/16/fopen): adding to final database dump
+0000.838 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_cookies.table.tmpr91.gz (26/16/fopen): adding to final database dump
+0000.840 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_cookies.table.gz (27/16/fopen): adding to final database dump
+0000.841 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_dnsmpd.table.tmpr0.gz (28/16/fopen): adding to final database dump
+0000.843 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_dnsmpd.table.gz (29/16/fopen): adding to final database dump
+0000.844 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_services.table.tmpr13.gz (30/16/fopen): adding to final database dump
+0000.846 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db-table-wp_cmplz_services.table.gz (31/16/fopen): adding to final database dump
+0000.882 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db.gz: finished writing out complete database file (238.1 KB)
+0000.892 (0) Total database tables backed up: 16 (backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db.gz, size: 243970, sha1: d81ef3f009ea326fa42fee19d445abd3ddd7b2d8, sha256: d1120ff34f89883cff007fb9de62fdeb8e6707eebe508b18d22f8c0ac4f5dc24)
+0000.900 (0) backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db.gz: db: This file has not yet been successfully uploaded: will queue
+0000.901 (0) Saving backup history. Total backup size: 238.3 KB
+0000.905 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0000.909 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0000.910 (0) No remote despatch: user chose no remote backup service
+0000.912 (0) Recording as successfully uploaded: backup_2024-12-03-1032_Celio_Talents_3182ecba10f9-db.gz
+0000.917 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0000.920 (0) Number of backup sets in history: 3; groups (db): 1
+0000.921 (0) Examining (for databases) backup set with group_id=0, nonce=3182ecba10f9, datestamp=1733221931 (Dec 03 2024 10:32:11)
+0000.923 (0) This backup set is the backup set just made, so will not be deleted.
+0000.923 (0) Examining (for databases) backup set with group_id=0, nonce=7736e5cf6fe0, datestamp=1726384204 (Sep 15 2024 07:10:04)
+0000.923 (0) This backup set remains non-empty (f=0/d=1); will retain in history
+0000.925 (0) Examining (for databases) backup set with group_id=0, nonce=887b3617a7bd, datestamp=1724925656 (Aug 29 2024 10:00:56)
+0000.925 (0) 1724925656: db: this set includes a database (backup_2024-08-29-1000_Celio_Talents_887b3617a7bd-db.gz); db count is now 2
+0000.925 (0) 1724925656: db: over retain limit (2); will delete this database
+0000.925 (0) Delete file: backup_2024-08-29-1000_Celio_Talents_887b3617a7bd-db.gz, service=none
+0000.927 (0) Deleting local copy (backup_2024-08-29-1000_Celio_Talents_887b3617a7bd-db.gz)
+0000.932 (0) This backup set is now empty; will remove from history
+0000.935 (0) Corresponding log file (log.887b3617a7bd.txt) not found - must have already been deleted
+0000.937 (0) Number of backup sets in history: 2; groups (files): 1
+0000.939 (0) Examining (for files) backup set with nonce=3182ecba10f9, datestamp=1733221931 (Dec 03 2024 10:32:11)
+0000.939 (0) This backup set remains non-empty (f=0/d=1); will retain in history
+0000.940 (0) Examining (for files) backup set with nonce=7736e5cf6fe0, datestamp=1726384204 (Sep 15 2024 07:10:04)
+0000.940 (0) This backup set remains non-empty (f=0/d=1); will retain in history
+0000.940 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0000.945 (0) Resume backup (3182ecba10f9, 0): finish run
+0000.951 (0) Decremented the semaphore (d) by 1
+0000.953 (0) Semaphore (d) unlocked
+0000.954 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0000.959 (0) The backup succeeded and is now complete
+0000.961 (0) No email will/can be sent - the user has not configured an email address.
+0000.962 (0) La sauvegarde a réussi et est maintenant terminée
