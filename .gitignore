@@ -16,6 +16,7 @@ Thumbs.db
 
 # Bedrock web files generated / not versioned
 /web/app/uploads/
+/web/app/updraft/
 /web/wp/
 /web/wp-config.php
 
